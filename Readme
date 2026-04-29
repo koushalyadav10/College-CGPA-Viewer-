@@ -1,0 +1,45 @@
+🚀 CGPA & Student Details Portal
+
+A secure web-based platform that allows students to view their academic performance, including CGPA and personal details, through an intuitive and user-friendly interface.
+
+📌 Live Demo
+
+🔗 Website: http://lpustdinfo.netlify.app/
+
+
+📖 Overview
+
+This project is designed to simplify how students access their academic records. Instead of navigating complex systems, users can quickly fetch their CGPA and related details in a streamlined and efficient manner.
+
+The system ensures smooth data retrieval while maintaining performance and usability.
+
+✨ Features
+🎓 View CGPA instantly
+📊 Access student academic details
+⚡ Fast and responsive interface
+🔐 Secure data handling
+🌐 Accessible from any device
+🧠 How It Works
+User visits the website
+Inputs required credentials (e.g., roll number or ID)
+System fetches student data from the source
+Displays CGPA and relevant details in real-time
+
+🔒 Note on Source Code
+
+The source code for this project is kept private due to data security and usage considerations.
+
+However, the live application is fully accessible through the link above for demonstration and evaluation purposes.
+
+📈 Highlights
+Clean and simple UI for better user experience
+Efficient data fetching and rendering
+Designed with real-world student needs in mind
+🧩 Future Improvements
+Login-based authentication system
+Dashboard with analytics
+Mobile app version
+Multi-university support
+🙌 Author
+
+Koushal Kumar Yadav
